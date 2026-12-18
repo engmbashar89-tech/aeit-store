@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://store.arc-it.co/sitemap.xml
