@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact | AEIT Store</title>
+<meta name="claude:search" content="Software store website for SBC troubleshooting tools: product pages, pricing, checkout choices, free trial download and legal pages. Dark blue technical design.">
+<meta name="description" content="AEIT builds SIP troubleshooting and monitoring software for Session Border Controllers.">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="logo" href="index.html"><img src="assets/logo.svg" alt=""><span>AEIT <em>Store</em><small>BE READY</small></span></a>
+<nav class="main"><a href="index.html">Home</a><a href="products.html">Products</a><a href="pricing.html">Pricing</a><a href="download.html">Free trial</a><a href="contact.html" class=on>Contact</a><a href="https://arc-it.co">AEIT company site</a></nav>
+</div></header>
+<main>
+
+<section><div class="wrap">
+<h2>Contact us</h2>
+<p class="sub">Sales questions, demos, quotes or invoices: write to us and we reply within one business day.</p>
+<div class="grid">
+<form class="contact" id="contact-form">
+<input name="name" placeholder="Your name" required>
+<input name="email" type="email" placeholder="Work email" required>
+<input name="company" placeholder="Company">
+<select name="topic" id="topic">
+<option value="general">General question</option><option value="buy">Buy a licence</option>
+<option value="trial">Free trial</option><option value="platform">SBC-NMS Platform demo / quote</option>
+<option value="invoice">Invoice / bank transfer</option><option value="technical">Technical question</option></select>
+<textarea name="message" placeholder="How can we help?" required></textarea>
+<button class="btn" type="submit">Send message</button>
+<p style="font-size:14px;color:var(--muted);margin:0">This opens your email app with the message ready to send.</p>
+</form>
+<div class="card"><h3>Email</h3><p><a href="mailto:software@arc-it.co">software@arc-it.co</a></p><h3 style="margin-top:20px">Phone</h3><p><a href="tel:+2026672823">+20 266 728 23</a><br>Mobile / WhatsApp: <a href="https://wa.me/201065541104">+20 106 554 1104</a></p><h3 style="margin-top:20px">Company</h3><p>Archimedes Educational and Information Technology (AEIT)<br>Plot 1285, No. 6, 49th St., Mokattam, Cairo, Egypt. P.O. Box 11439</p></div>
+</div></div></section>
+<script>var t=new URLSearchParams(location.search).get('topic');if(t){var s=document.getElementById('topic');if(s.querySelector('[value='+t+']'))s.value=t;}
+document.getElementById('contact-form').addEventListener('submit',function(e){e.preventDefault();var f=e.target,
+b='Name: '+f.name.value+'
+Email: '+f.email.value+'
+Company: '+f.company.value+'
+
+'+f.message.value;
+location.href='mailto:'+ARC_CONTACT+'?subject='+encodeURIComponent('[AEIT Store] '+f.topic.options[f.topic.selectedIndex].text)+'&body='+encodeURIComponent(b);});</script>
+
+</main>
+<footer><div class="wrap">
+<div>&copy; 2026 Archimedes Educational and Information Technology (AEIT). All rights reserved.<br>Plot 1285, No. 6, 49th St., Mokattam, Cairo, Egypt. P.O. Box 11439</div>
+<div><a href="terms.html">Terms</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="refund.html">Refund policy</a> &middot; <a href="contact.html">Contact</a></div>
+</div></footer>
+<script src="assets/payments.js"></script>
+</body>
+</html>
